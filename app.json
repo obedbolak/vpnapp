@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "ProtonVPN Tunnel",
+    "slug": "proton-vpn-app",
+    "version": "1.0.0",
+    "sdkVersion": "53.0.0",
+    "orientation": "portrait",
+    "scheme": "protonvpn",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0B0F",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.protonvpnapp",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "fetch",
+          "processing",
+          "network-authentication"
+        ],
+        "NSLocalNetworkUsageDescription": "This app needs local network access to manage VPN connections.",
+        "NEVPNUsageDescription": "This app uses VPN to protect your internet connection."
+      }
+    },
+    "android": {
+      "package": "com.yourname.protonvpnapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0A0B0F"
+      },
+      "permissions": [
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_NETWORK_STATE",
+        "android.permission.CHANGE_WIFI_STATE",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.WAKE_LOCK"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-background-fetch",
+      "expo-task-manager",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#6C4FE8",
+          "sounds": []
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b2af1e22-795a-4355-b82d-cd2f94c4069e"
+      }
+    }
+  }
+}
